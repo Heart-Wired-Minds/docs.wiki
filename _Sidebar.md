@@ -2,5 +2,6 @@
 - [System](Home-System)
   - [Sensors](Home-System-Sensors)
   - [Compute](Home-System-Compute)
+  - [Displays](Home-System-Displays)
   - [Configuration](Home-System-Configuration)
 - [Server](Home-Server)
