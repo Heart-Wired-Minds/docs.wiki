@@ -6,7 +6,7 @@
     - [Handlebar Display](Home-System-Displays-Handlebar)
     - [Frame Display](Home-System-Displays-Frame)
   - [ABS](Home-System-Abs)
-  - [Dual drive](Home-System-Dual-Drive)
+  - [Dual Drive](Home-System-Dual-Drive)
   - [Configuration](Home-System-Configuration)
   - [Simulator](Home-System-Simulator)
     - [Bike Components](Home-System-Simulator-Components)
