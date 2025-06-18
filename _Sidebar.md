@@ -2,4 +2,4 @@
 - [System](Home-System)
   - [Sensors](Home-System-Sensors)
   - [Compute](Home-System-Compute)
-  - [Config](Home-System-Configuration)
+  - [Configuration](Home-System-Configuration)
