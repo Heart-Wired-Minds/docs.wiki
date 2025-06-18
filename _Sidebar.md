@@ -8,4 +8,7 @@
   - [ABS](Home-System-Abs)
   - [Dual drive](Home-System-Dual-Drive)
   - [Configuration](Home-System-Configuration)
+  - [Simulator](Home-System-Simulator)
+    - [Bike Components](Home-System-Simulator-Components)
+    - [Bike](Home-System-Simulator-Bike)
 - [Server](Home-Server)
