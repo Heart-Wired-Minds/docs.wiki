@@ -4,6 +4,6 @@
   - [Compute](Home-System-Compute)
   - [Displays](Home-System-Displays)
   - [ABS](Home-System-Abs)
-   -[Dual drive](Home-System-Dual-Drive)
+  - [Dual drive](Home-System-Dual-Drive)
   - [Configuration](Home-System-Configuration)
 - [Server](Home-Server)
