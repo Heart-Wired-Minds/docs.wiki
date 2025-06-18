@@ -3,3 +3,4 @@
   - [Sensors](Home-System-Sensors)
   - [Compute](Home-System-Compute)
   - [Configuration](Home-System-Configuration)
+- [Server](Home-Server)
