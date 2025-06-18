@@ -3,6 +3,8 @@
   - [Sensors](Home-System-Sensors)
   - [Compute](Home-System-Compute)
   - [Displays](Home-System-Displays)
+    - [Handlebar Display](Home-System-Displays-Handlebar)
+    - [Frame Display](Home-System-Displays-Frame)
   - [ABS](Home-System-Abs)
   - [Dual drive](Home-System-Dual-Drive)
   - [Configuration](Home-System-Configuration)
