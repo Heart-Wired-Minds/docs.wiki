@@ -1,5 +1,5 @@
 - [Home](Home)
 - [System](Home-System)
-  - Sensors (Home-System-Sensors)
-  - Compute (Home-System-Compute)
-  - Config (Home-System-Config)
+  - [Sensors] (Home-System-Sensors)
+  - [Compute] (Home-System-Compute)
+  - [Config] (Home-System-Config)
